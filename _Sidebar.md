@@ -6,7 +6,7 @@
   * [Opening the Widget](https://github.com/jazz-community/rtc-git-connector/wiki/2.1-Opening-the-Widget)
   * [Selecting a Git Repository](https://github.com/jazz-community/rtc-git-connector/wiki/2.2-Selecting-a-Git-Repository)
   * [Adding an Access Token](https://github.com/jazz-community/rtc-git-connector/wiki/2.3-Adding-an-Access-Token)
-  * [Creating a Link](https://github.com/jazz-community/rtc-git-connector/wiki/2.4-Creating-a-Link)
+  * [Creating Links](https://github.com/jazz-community/rtc-git-connector/wiki/2.4-Creating-Links)
   * [Creating an Issue](https://github.com/jazz-community/rtc-git-connector/wiki/2.5-Creating-an-Issue)
   * [Viewing Created Links](https://github.com/jazz-community/rtc-git-connector/wiki/2.6-Viewing-Created-Links)
   * [Viewing Comments in Git](https://github.com/jazz-community/rtc-git-connector/wiki/2.7-Viewing-Comments-in-Git)
