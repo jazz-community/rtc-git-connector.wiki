@@ -8,6 +8,7 @@
   * [Adding an Access Token](https://github.com/jazz-community/rtc-git-connector/wiki/2.3-Adding-an-Access-Token)
   * [Creating Links](https://github.com/jazz-community/rtc-git-connector/wiki/2.4-Creating-Links)
   * [Creating an Issue in Git](https://github.com/jazz-community/rtc-git-connector/wiki/2.5-Creating-an-Issue)
+  * [Creating Work Items from Git Issues](https://github.com/jazz-community/rtc-git-connector/wiki/2.10-Creating-Work-Items)
   * [Viewing Created Links](https://github.com/jazz-community/rtc-git-connector/wiki/2.6-Viewing-Created-Links)
   * [Viewing Comments in Git](https://github.com/jazz-community/rtc-git-connector/wiki/2.7-Viewing-Comments-in-Git)
   * [Searching and Filtering](https://github.com/jazz-community/rtc-git-connector/wiki/2.8-Advanced-Features)
