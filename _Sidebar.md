@@ -19,3 +19,4 @@
   * [Server White List Configuration](https://github.com/jazz-community/rtc-git-connector/wiki/3.3-White-List-Configuration)
   * [Git Repository Registration](https://github.com/jazz-community/rtc-git-connector/wiki/3.4-Git-Repository-Registration)
   * [Custom Issue Templates](https://github.com/jazz-community/rtc-git-connector/wiki/3.5-Custom-Issue-Templates)
+  * [Custom Theme](https://github.com/jazz-community/rtc-git-connector/wiki/3.6-Custom-Theme)
